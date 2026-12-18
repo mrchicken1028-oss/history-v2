@@ -1,0 +1,65 @@
+<resources>
+    <string name="app_name">O/L Map Atlas</string>
+
+    <!-- Navigation -->
+    <string name="nav_atlas">Atlas</string>
+    <string name="nav_practice">Practice</string>
+    <string name="nav_papers">Past Papers</string>
+    <string name="nav_syllabus">Syllabus</string>
+
+    <!-- Map Types -->
+    <string name="map_sri_lanka">Sri Lanka</string>
+    <string name="map_world">World Map</string>
+    <string name="map_sl_paper_code">Q1 (a)(i) • Sri Lanka</string>
+    <string name="map_world_paper_code">Q1 (a)(ii) • World</string>
+
+    <!-- Atlas Screen -->
+    <string name="atlas_title">O/L History Atlas</string>
+    <string name="atlas_subtitle">G.C.E. O/L English Medium</string>
+    <string name="search_places_hint">Search places, rivers, tanks…</string>
+    <string name="reset_zoom">Reset zoom</string>
+    <string name="toggle_labels">Toggle labels</string>
+    <string name="bookmark_place">Bookmark location</string>
+    <string name="remove_bookmark">Remove bookmark</string>
+    <string name="practice_this_category">Practice Category</string>
+    <string name="exam_tip_label">Exam Anchor Tip</string>
+    <string name="syllabus_note_label">O/L Historical Context</string>
+    <string name="past_papers_asked_label">Asked in O/L Papers</string>
+    <string name="tap_map_prompt">Tap any pin or river on the official O/L map to study its exam anchor &amp; history.</string>
+
+    <!-- Practice Screen -->
+    <string name="practice_title">Map Marking Trainer</string>
+    <string name="practice_subtitle">Mark on authentic G.C.E. O/L exam maps</string>
+    <string name="start_practice">Start Marking</string>
+    <string name="confirm_mark">Confirm Mark</string>
+    <string name="next_question">Next Place</string>
+    <string name="finish_exam">View Marksheet</string>
+    <string name="show_hint">Exam Hint</string>
+    <string name="tap_to_place_pin">Pinch to zoom, then tap the map to place your mark</string>
+    <string name="adjust_pin_hint">Tap elsewhere to refine your mark, or confirm</string>
+    <string name="result_exact">Exact Exam Mark! (1 / 1)</string>
+    <string name="result_close">Close — Borderline Mark</string>
+    <string name="result_missed">Missed — Check True Location</string>
+    <string name="retry_missed">Retry Missed</string>
+    <string name="new_drill">Back to Drills</string>
+    <string name="exam_marksheet_title">O/L Marking Summary</string>
+
+    <!-- Past Papers Screen -->
+    <string name="papers_title">O/L Past Papers</string>
+    <string name="papers_subtitle">Question 1 (a)(i) &amp; (ii) • 2016–2024</string>
+    <string name="sit_sl_paper">Mark Sri Lanka (12)</string>
+    <string name="sit_world_paper">Mark World (6)</string>
+    <string name="view_answer_map">Answer Map</string>
+
+    <!-- Syllabus & Rules Screen -->
+    <string name="syllabus_title">Syllabus &amp; Exam Guide</string>
+    <string name="syllabus_subtitle">Grade 10 &amp; 11 Map Marking Mastery</string>
+    <string name="strict_mode_label">Strict Examiner Radius</string>
+    <string name="strict_mode_desc">Tighter pin accuracy required for full marks</string>
+    <string name="hints_enabled_label">Allow Landmark Hints</string>
+    <string name="hints_enabled_desc">Show optional exam anchor clue during practice</string>
+    <string name="bookmarked_section">Saved for Revision</string>
+    <string name="high_freq_section">Most Repeated in O/L Exams</string>
+    <string name="marking_rules_section">Department of Examinations Marking Rules</string>
+    <string name="empty_bookmarks">Bookmark tricky tanks, ports, or straits from the Atlas to build your personal revision shortlist.</string>
+</resources>
